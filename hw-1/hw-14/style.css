@@ -1,0 +1,106 @@
+* {
+    margin: 3px;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+}
+
+nav a {
+    display: inline-block;
+    border: 1px solid lightgray;
+    border-radius: 7px;
+    padding: 1px 2px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+    background-color: #c2410c;
+}
+
+nav a:active {
+    transform: scale(0.95);
+}
+
+nav a:focus-visible {
+    outline: 5px solid green;
+    outline-offset: 3px;
+}
+
+.search-filters button {
+    background-color: orange;
+    color: white;
+    padding: 1px 2px;
+    border-radius: 7px;
+    cursor: not-allowed;
+}
+
+.search-filters span {
+    color: gray;
+    opacity: 85%;
+}
+
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 15px;
+}
+
+.catalog a {
+    border: 1px solid lightgray;
+    border-radius: 7px;
+    padding: 1px 2px;
+    background-color: orange;
+    color: white;
+    text-decoration: none;
+    pointer-events: none;
+}
+
+.card {
+    width: 90%;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+footer a {
+    text-decoration: none;
+    color: black;
+    pointer-events: none;
+}
+
+@media (min-width: 768px) {
+    nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+    .catalog {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+@media (min-width: 1280px) {
+    nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .catalog {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./style.css">
+        <title>Адаптивный каталог учебных ресурсов</title>
+    </head>
+    <body>
+        <header>
+            <h1>Адаптивный каталог учебных ресурсов</h1>
+            <nav>
+                <a href="#index">Главная</a>
+                <a href="#search-filters">Поиск и фильтры</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </header>
+        <main>
+            <section id="index" class="index">
+                <h2>Каталог учебных ресурсов</h2>
+                <p>Подборка полезных образовательных материалов для изучения программирования и веб-разработки.</p>
+            </section>
+            <section id="search-filters" class="search-filters">
+                <article class="search">
+                    <h2>Найдите подходящий ресурс:</h2>
+                    <label for="resource-search">Найти ресурс:</label>
+                    <br>
+                    <input type="search" id="resource-search" placeholder="Введите название ресурса" minlength="5" maxlength="20" required>
+                    <button disabled>Поиск</button>
+                </article>
+                <article class="category">
+                    <h3>Выберите категорию:</h3>
+                    <br>
+                    <input type="checkbox" id="html-css" name="major" value="html-css">
+                    <label for="html-css">HTML/CSS</label>
+                    <br>
+                    <input type="checkbox" id="js" name="major" value="js">
+                    <label for="js">JavaScript</label>
+                    <br>
+                    <input type="checkbox" id="py" name="major" value="py">
+                    <label for="py">Python</label>
+                </article>
+                <article class="proficiency-level">
+                    <h3>Выберите уровень сложности:</h3>
+                    <input type="radio" id="basic" name="level" value="basic">
+                    <label for="basic">Начинающий</label>
+                    <br>
+                    <input type="radio" id="middle" name="level" value="middle">
+                    <label for="middle">Средний</label>
+                    <br>
+                    <input type="radio" id="senior" name="level" value="senior">
+                    <label for="senior">Продвинутый</label>
+                </article>
+                <span>Поиск и фильтры представлены в демонстрационном режиме.</span>
+                <h2>Все учебные ресурсы</h2>
+            </section>
+            <section id="catalog" class="catalog">
+                <article class="card">
+                    <h3>HTML — структура веб-страниц</h3>
+                    <p>Изучите основные HTML-теги, семантику и создание структуры веб-страниц.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить HTML</a>
+                </article>
+                <article class="card">
+                    <h3>CSS — оформление страниц</h3>
+                    <p>Научитесь работать с цветами, шрифтами, отступами и оформлением элементов.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить CSS</a>
+                </article>
+                <article class="card">
+                    <h3>Flexbox — расположение элементов</h3>
+                    <p>Освойте гибкое расположение элементов и управление свободным пространством.
+</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить Flexbox</a>
+                </article>
+                <article class="card">
+                    <h3>Grid — создание сеток</h3>
+                    <p>Разберитесь, как создавать удобные сетки и размещать элементы в строках и столбцах.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить Grid</a>
+                </article>
+                <article class="card">
+                    <h3>JavaScript — интерактивность</h3>
+                    <p>Познакомьтесь с переменными, условиями и функциями, чтобы добавлять интерактивность.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить JavaScript</a>
+                </article>
+                <article class="card">
+                    <h3>Git — контроль версий</h3>
+                    <p>Научитесь сохранять изменения проекта, работать с историей кода и управлять версиями.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить Git</a>
+                </article>
+                <article class="card">
+                    <h3>Адаптивность — сайты на разных экранах</h3>
+                    <p>Узнайте, как создавать страницы, которые удобно просматривать на телефонах, планшетах и компьютерах.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить адаптивность</a>
+                </article>
+                <article class="card">
+                    <h3>Доступность — сайты для всех</h3>
+                    <p>Изучите основы доступности: семантическую разметку, контрастность и управление клавиатурой.</p>
+                    <a href="https://example.com" target="_blank" rel="noopener">Изучить доступность</a>
+                </article>
+            </section>
+        </main>
+        <footer id="contacts" class="contacts">
+            <a href="mailto:learn@example.com">Email: learn@example.com</a>
+            <a href="https://telegram.com/">Telegram: @learn_resources</a>
+            <p>© 2026 — Каталог учебных ресурсов</p>
+        </footer>
+    </body>
+</html>
